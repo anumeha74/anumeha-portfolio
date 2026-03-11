@@ -1,5 +1,9 @@
 import { Navbar } from "@/components/ui/Navbar";
 import { Hero } from "@/components/sections/Hero";
+import { WorkExperience } from "@/components/sections/WorkExperience";
+import { AboutMe } from "@/components/sections/AboutMe";
+import { Interests } from "@/components/sections/Interests";
+import { Contact } from "@/components/sections/Contact";
 import { Footer } from "@/components/sections/Footer";
 
 export default function Home() {
@@ -8,10 +12,10 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
-        <section id="work" className="min-h-[50vh] py-24" />
-        <section id="about" className="min-h-[50vh] py-24" />
-        <section id="interests" className="min-h-[50vh] py-24" />
-        <section id="contact" className="min-h-[50vh] py-24" />
+        <WorkExperience />
+        <AboutMe />
+        <Interests />
+        <Contact />
       </main>
       <Footer />
     </>
