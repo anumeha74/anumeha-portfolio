@@ -12,10 +12,10 @@ export function Footer() {
             &copy; {new Date().getFullYear()} {siteConfig.name}. Designed &
             built with care.
           </p>
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-2">
             <a
               href={`mailto:${contact.email}`}
-              className="text-text-muted transition-colors hover:text-accent-coral"
+              className="flex h-10 w-10 items-center justify-center rounded-lg text-text-muted transition-colors hover:text-accent-coral"
               aria-label="Email"
             >
               <Mail className="h-4 w-4" />
@@ -24,7 +24,7 @@ export function Footer() {
               href={contact.links[0].href}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-text-muted transition-colors hover:text-accent-coral"
+              className="flex h-10 w-10 items-center justify-center rounded-lg text-text-muted transition-colors hover:text-accent-coral"
               aria-label="LinkedIn"
             >
               <Linkedin className="h-4 w-4" />

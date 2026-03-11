@@ -20,7 +20,7 @@ export function TimelineCard({
   isLast = false,
 }: TimelineCardProps) {
   return (
-    <div className="relative flex gap-6 md:gap-8">
+    <div className="relative flex gap-4 sm:gap-6 md:gap-8">
       {/* Timeline line and dot */}
       <div className="flex flex-col items-center">
         <div className="h-3 w-3 shrink-0 rounded-full border-2 border-accent-coral bg-background" />

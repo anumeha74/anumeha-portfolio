@@ -47,7 +47,7 @@ export function Hero() {
           text={hero.name}
           as="h1"
           delay={0.2}
-          className="font-heading text-5xl font-bold leading-tight tracking-tight text-text-primary md:text-7xl lg:text-8xl"
+          className="font-heading text-4xl font-bold leading-tight tracking-tight text-text-primary sm:text-5xl md:text-7xl lg:text-8xl"
         />
 
         <motion.p
