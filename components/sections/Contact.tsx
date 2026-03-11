@@ -1,12 +1,16 @@
 "use client";
 
+import { motion } from "framer-motion";
 import { contact } from "@/lib/data";
 import { SectionWrapper } from "@/components/ui/SectionWrapper";
 import { Button } from "@/components/ui/button";
 import { GradientOrb } from "@/components/ui/GradientOrb";
+import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { Mail, ExternalLink } from "lucide-react";
 
 export function Contact() {
+  const prefersReducedMotion = useReducedMotion();
+
   return (
     <SectionWrapper id="contact" className="relative overflow-hidden">
       <GradientOrb
@@ -16,23 +20,40 @@ export function Contact() {
       />
 
       <div className="relative z-10 text-center">
-        <h2
+        <motion.h2
           className="font-heading text-4xl font-bold md:text-5xl lg:text-6xl"
           style={{
-            background: "linear-gradient(135deg, var(--accent-coral), var(--accent-violet))",
+            background:
+              "linear-gradient(135deg, var(--accent-coral), var(--accent-violet))",
             WebkitBackgroundClip: "text",
             WebkitTextFillColor: "transparent",
             backgroundClip: "text",
           }}
+          initial={prefersReducedMotion ? false : { opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, ease: "easeOut" }}
         >
           {contact.heading}
-        </h2>
+        </motion.h2>
 
-        <p className="mx-auto mt-4 max-w-md text-lg text-text-secondary">
+        <motion.p
+          className="mx-auto mt-4 max-w-md text-lg text-text-secondary"
+          initial={prefersReducedMotion ? false : { opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, ease: "easeOut", delay: 0.15 }}
+        >
           {contact.subtext}
-        </p>
+        </motion.p>
 
-        <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
+        <motion.div
+          className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row"
+          initial={prefersReducedMotion ? false : { opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, ease: "easeOut", delay: 0.3 }}
+        >
           <a href={`mailto:${contact.email}`}>
             <Button
               size="lg"
@@ -42,9 +63,15 @@ export function Contact() {
               {contact.email}
             </Button>
           </a>
-        </div>
+        </motion.div>
 
-        <div className="mt-6 flex items-center justify-center gap-6">
+        <motion.div
+          className="mt-6 flex items-center justify-center gap-6"
+          initial={prefersReducedMotion ? false : { opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, delay: 0.45 }}
+        >
           {contact.links.map((link) => (
             <a
               key={link.label}
@@ -57,7 +84,7 @@ export function Contact() {
               <ExternalLink className="h-3 w-3" />
             </a>
           ))}
-        </div>
+        </motion.div>
       </div>
     </SectionWrapper>
   );

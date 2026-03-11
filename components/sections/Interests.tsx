@@ -1,10 +1,14 @@
 "use client";
 
+import { motion } from "framer-motion";
 import { interests } from "@/lib/data";
 import { SectionWrapper } from "@/components/ui/SectionWrapper";
 import { Badge } from "@/components/ui/badge";
+import { useReducedMotion } from "@/hooks/useReducedMotion";
 
 export function Interests() {
+  const prefersReducedMotion = useReducedMotion();
+
   return (
     <SectionWrapper id="interests">
       <div className="grid gap-16 md:grid-cols-2">
@@ -17,7 +21,6 @@ export function Interests() {
             {interests.dogs.description}
           </p>
 
-          {/* Abstract dog illustration placeholder */}
           <div className="mt-8 flex aspect-video items-center justify-center rounded-2xl border border-border/50 bg-surface/50">
             <div className="text-center">
               <span className="text-5xl">🐕‍🦺</span>
@@ -37,7 +40,17 @@ export function Interests() {
             {interests.books.description}
           </p>
 
-          <div className="mt-8 flex flex-wrap gap-2">
+          <motion.div
+            className="mt-8 flex flex-wrap gap-2"
+            initial={prefersReducedMotion ? false : "hidden"}
+            whileInView="visible"
+            viewport={{ once: true, margin: "-50px" }}
+            variants={
+              prefersReducedMotion
+                ? undefined
+                : { hidden: {}, visible: { transition: { staggerChildren: 0.05 } } }
+            }
+          >
             {interests.books.list.map((book, i) => {
               const colors = [
                 "border-accent-coral/20 bg-accent-coral/5 text-accent-coral hover:bg-accent-coral/10",
@@ -45,16 +58,31 @@ export function Interests() {
                 "border-accent-teal/20 bg-accent-teal/5 text-accent-teal hover:bg-accent-teal/10",
               ];
               return (
-                <Badge
+                <motion.div
                   key={book}
-                  variant="outline"
-                  className={`cursor-default px-3 py-1.5 text-sm font-normal transition-colors ${colors[i % colors.length]}`}
+                  variants={
+                    prefersReducedMotion
+                      ? undefined
+                      : {
+                          hidden: { opacity: 0, scale: 0.8 },
+                          visible: {
+                            opacity: 1,
+                            scale: 1,
+                            transition: { duration: 0.3, ease: "easeOut" },
+                          },
+                        }
+                  }
                 >
-                  {book}
-                </Badge>
+                  <Badge
+                    variant="outline"
+                    className={`cursor-default px-3 py-1.5 text-sm font-normal transition-colors ${colors[i % colors.length]}`}
+                  >
+                    {book}
+                  </Badge>
+                </motion.div>
               );
             })}
-          </div>
+          </motion.div>
         </div>
       </div>
     </SectionWrapper>

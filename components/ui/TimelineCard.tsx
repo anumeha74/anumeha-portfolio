@@ -1,8 +1,8 @@
 "use client";
 
+import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { cn } from "@/lib/utils";
 
 interface TimelineCardProps {
   company: string;
@@ -30,35 +30,41 @@ export function TimelineCard({
       </div>
 
       {/* Card content */}
-      <Card className="mb-8 w-full border-border/50 bg-surface/50 backdrop-blur-sm transition-colors hover:border-accent-coral/20 hover:bg-surface/80">
-        <CardContent className="p-5 md:p-6">
-          <div className="mb-3 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-            <div>
-              <h3 className="font-heading text-lg font-semibold text-text-primary">
-                {company}
-              </h3>
-              <p className="text-sm text-text-secondary">{role}</p>
-            </div>
-            <Badge
-              variant="outline"
-              className="w-fit border-accent-violet/30 bg-accent-violet/10 text-xs text-accent-violet"
-            >
-              {duration}
-            </Badge>
-          </div>
-          <ul className="space-y-2">
-            {bullets.map((bullet, i) => (
-              <li
-                key={i}
-                className="flex gap-2 text-sm leading-relaxed text-text-secondary"
+      <motion.div
+        className="mb-8 w-full"
+        whileHover={{ scale: 1.01 }}
+        transition={{ duration: 0.2, ease: "easeOut" }}
+      >
+        <Card className="border-border/50 bg-surface/50 backdrop-blur-sm transition-all duration-300 hover:border-accent-coral/20 hover:bg-surface/80 hover:shadow-lg hover:shadow-accent-coral/5">
+          <CardContent className="p-5 md:p-6">
+            <div className="mb-3 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+              <div>
+                <h3 className="font-heading text-lg font-semibold text-text-primary">
+                  {company}
+                </h3>
+                <p className="text-sm text-text-secondary">{role}</p>
+              </div>
+              <Badge
+                variant="outline"
+                className="w-fit border-accent-violet/30 bg-accent-violet/10 text-xs text-accent-violet"
               >
-                <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-accent-teal/60" />
-                {bullet}
-              </li>
-            ))}
-          </ul>
-        </CardContent>
-      </Card>
+                {duration}
+              </Badge>
+            </div>
+            <ul className="space-y-2">
+              {bullets.map((bullet, i) => (
+                <li
+                  key={i}
+                  className="flex gap-2 text-sm leading-relaxed text-text-secondary"
+                >
+                  <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-accent-teal/60" />
+                  {bullet}
+                </li>
+              ))}
+            </ul>
+          </CardContent>
+        </Card>
+      </motion.div>
     </div>
   );
 }
