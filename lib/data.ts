@@ -45,6 +45,21 @@ export interface InterestsData {
   };
 }
 
+export interface CaseStudy {
+  title: string;
+  company: string;
+  description: string;
+  methods: string[];
+  outcome: string;
+}
+
+export interface Testimonial {
+  quote: string;
+  name: string;
+  role: string;
+  company: string;
+}
+
 export interface ContactData {
   heading: string;
   subtext: string;
@@ -86,7 +101,7 @@ export const hero: HeroData = {
   name: "Anumeha Jain",
   tagline:
     "Rooted in curiosity, driven by clarity, a UX Researcher on an ever-curious quest!",
-  labels: ["Insight Hunter", "Former Engineer", "Lifelong Learner"],
+  labels: [],
   cta: {
     primary: { text: "View My Work", href: "#work" },
     secondary: { text: "Get in Touch", href: "#contact" },
@@ -95,13 +110,24 @@ export const hero: HeroData = {
 
 export const experience: ExperienceItem[] = [
   {
+    company: "Walkover",
+    role: "Product Researcher & Designer",
+    duration: "Oct 2025 – Present",
+    bullets: [
+      "Conducted a comprehensive UX audit of ViaSocket — an automation platform — utilizing behavioral data analysis, competitor analysis, and usability testing to identify critical friction points in the flow-creation experience for first-time users.",
+      "Translated research insights into actionable design solutions by creating wireframes and prototypes that streamlined onboarding and simplified complex automation workflows.",
+      "Contributed to building and refining the design system to ensure consistency and scalability across the product.",
+      "Initiated and led cross-functional UX workshops across teams, covering research methodologies, design principles, and inspiration frameworks — enabling team-wide product thinking and collaborative identification of usability improvements.",
+    ],
+  },
+  {
     company: "UDot",
     role: "UX Researcher",
     duration: "12 Months",
     bullets: [
-      "Led 10+ field studies at inclusive schools using contextual inquiries, interviews, and ethnographic research to uncover recurring challenges and behavioral patterns informing 90% of early product hypotheses.",
-      "Designed and validated a modular content framework that helps in simplifying the self-paced learning experience of a visually impaired student and tested it through usability testing. Resulting in a 50% increase in engagement and concept retention.",
-      "Led 10+ research alignment sessions with engineers to translate user needs into actionable features that helped in development.",
+      "Led 10+ field studies at inclusive schools using contextual inquiries, interviews, and ethnographic research, informing 90% of early product hypotheses.",
+      "Designed and validated a modular content framework for visually impaired students, resulting in a 50% increase in engagement and retention.",
+      "Led 10+ research alignment sessions with engineers to translate user needs into actionable features.",
     ],
   },
   {
@@ -109,9 +135,9 @@ export const experience: ExperienceItem[] = [
     role: "Associate UX Researcher",
     duration: "4 Months",
     bullets: [
-      "Led foundational research on career exploration across three distinct cohorts, generating insights that shaped product direction and drove impactful design iterations.",
-      "Conducted in-depth research across B2B and B2C products using usability testing, contextual inquiry, and user interviews, crafting end-to-end research plans with screeners, participant criteria, and interview guides, and synthesizing insights into clear, actionable recommendations for design teams.",
-      "Collaborated with product designers to translate insights into design solutions that enhanced product strategy and user experience.",
+      "Led foundational research across three cohorts, generating insights that shaped product direction and design iterations.",
+      "Conducted end-to-end research across B2B and B2C products using usability testing, contextual inquiry, and user interviews, synthesizing insights into actionable recommendations.",
+      "Collaborated with product designers to translate insights into design solutions that enhanced product strategy.",
     ],
   },
   {
@@ -119,9 +145,53 @@ export const experience: ExperienceItem[] = [
     role: "UI/UX Design Intern",
     duration: "5 Months",
     bullets: [
-      "Improved the hotel management system\u2019s user experience by redesigning its information architecture, making key workflows faster and more intuitive.",
-      "Contributed to the design of features like Global Search, Tape Chart View, Folio Design, and Room View, improving visual hierarchy and navigation to create a more intuitive and efficient user experience.",
+      "Redesigned the hotel management system\u2019s information architecture, making key workflows faster and more intuitive.",
+      "Designed features like Global Search, Tape Chart View, Folio Design, and Room View, improving visual hierarchy and navigation.",
     ],
+  },
+];
+
+export const caseStudies: CaseStudy[] = [
+  {
+    title: "Improving First-Time User Experience for ViaSocket",
+    company: "Walkover",
+    description:
+      "Conducted an end-to-end UX audit of ViaSocket's flow-creation experience using behavioral data analysis, competitor benchmarking, and usability testing. Synthesized findings into actionable insights and designed wireframes and prototypes to eliminate onboarding friction for new users.",
+    methods: ["UX Audit", "Usability Testing", "Competitor Analysis", "Behavioral Data Analysis", "Wireframing & Prototyping", "Insight Synthesis"],
+    outcome: "Streamlined first-time user onboarding and improved flow-creation experience through research-driven design solutions",
+  },
+  {
+    title: "Redesigning Accessible Learning",
+    company: "UDot",
+    description:
+      "Conducted field studies at inclusive schools to understand how visually impaired students engage with self-paced learning, then designed a modular content framework to simplify their experience.",
+    methods: ["Field Studies", "Contextual Inquiry", "Usability Testing"],
+    outcome: "50% increase in engagement and retention",
+  },
+  {
+    title: "Career Exploration Research",
+    company: "ColReTech",
+    description:
+      "Led foundational research across three distinct cohorts to understand how users explore career paths, generating insights that directly shaped product direction.",
+    methods: ["User Interviews", "B2B/B2C Research", "Insight Synthesis"],
+    outcome: "Shaped product roadmap and design iterations",
+  },
+];
+
+export const testimonials: Testimonial[] = [
+  {
+    quote:
+      "Anumeha brings rare structure and clarity to fast-moving, ambiguous environments. She stays calm under pressure, asks the right questions, and adapts quickly — I\u2019ve seen her reframe an entire research approach mid-pilot when the initial plan wasn\u2019t landing. Her meticulous documentation keeps teams aligned, and her deep commitment to user-centered design has had a real impact on our product.",
+    name: "Pranav Bhaven Savla",
+    role: "AI & Computational Photography Researcher",
+    company: "UDot",
+  },
+  {
+    quote:
+      "Working with Anumeha was a turning point for our design process. She brought empathy and rigor in equal measure.",
+    name: "Your Name Here",
+    role: "Role",
+    company: "Company",
   },
 ];
 
@@ -134,7 +204,7 @@ export const about: AboutData = {
   ],
   highlightPhrase:
     "I\u2019ve chosen a career that lets me do what I love: knowing people and their problems.",
-  image: "/images/anumeha.jpg",
+  image: "/images/m2.jpeg",
 };
 
 export const interests: InterestsData = {

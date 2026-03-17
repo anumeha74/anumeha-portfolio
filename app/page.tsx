@@ -1,6 +1,8 @@
 import { Navbar } from "@/components/ui/Navbar";
 import { Hero } from "@/components/sections/Hero";
 import { WorkExperience } from "@/components/sections/WorkExperience";
+import { CaseStudies } from "@/components/sections/CaseStudies";
+import { Testimonials } from "@/components/sections/Testimonials";
 import { AboutMe } from "@/components/sections/AboutMe";
 import { Interests } from "@/components/sections/Interests";
 import { Contact } from "@/components/sections/Contact";
@@ -13,6 +15,8 @@ export default function Home() {
       <main>
         <Hero />
         <WorkExperience />
+        <CaseStudies />
+        <Testimonials />
         <AboutMe />
         <Interests />
         <Contact />

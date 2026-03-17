@@ -24,6 +24,13 @@
 
 ## Work Experience
 
+### Product Researcher & Designer — Walkover (Oct 2025 – Present)
+
+- Conducted a comprehensive UX audit of ViaSocket — an automation platform — utilizing behavioral data analysis, competitor analysis, and usability testing to identify critical friction points in the flow-creation experience for first-time users.
+- Translated research insights into actionable design solutions by creating wireframes and prototypes that streamlined onboarding and simplified complex automation workflows.
+- Contributed to building and refining the design system to ensure consistency and scalability across the product.
+- Initiated and led cross-functional UX workshops across teams, covering research methodologies, design principles, and inspiration frameworks — enabling team-wide product thinking and collaborative identification of usability improvements.
+
 ### UX Researcher — UDot (12 Months)
 
 - Led 10+ field studies at inclusive schools using contextual inquiries, interviews, and ethnographic research to uncover recurring challenges and behavioral patterns informing 90% of early product hypotheses.

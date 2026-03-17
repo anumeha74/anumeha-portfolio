@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { interests } from "@/lib/data";
 import { SectionWrapper } from "@/components/ui/SectionWrapper";
@@ -11,23 +12,26 @@ export function Interests() {
 
   return (
     <SectionWrapper id="interests">
-      <div className="grid gap-16 md:grid-cols-2">
+      <div className="flex flex-col gap-20">
         {/* Dogs section */}
         <div>
           <h2 className="font-heading text-3xl font-bold text-text-primary md:text-4xl">
             {interests.dogs.heading}
           </h2>
-          <p className="mt-3 text-text-secondary">
+          <p className="mt-2 text-text-secondary">
             {interests.dogs.description}
           </p>
 
-          <div className="mt-8 flex aspect-video items-center justify-center rounded-2xl border border-border/50 bg-surface/50">
-            <div className="text-center">
-              <span className="text-5xl">🐕‍🦺</span>
-              <p className="mt-2 text-sm text-text-muted">
-                Furry friends gallery
-              </p>
-            </div>
+          <div className="mx-auto mt-4 max-w-lg overflow-hidden rounded-2xl border border-border/50">
+            <Image
+              src="/images/dog layout final.png"
+              alt="Furry friends gallery"
+              width={1080}
+              height={1236}
+              className="h-auto w-full"
+              sizes="(max-width: 768px) 90vw, 512px"
+              priority
+            />
           </div>
         </div>
 

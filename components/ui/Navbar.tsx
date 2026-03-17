@@ -5,7 +5,7 @@ import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { MobileMenu } from "@/components/ui/MobileMenu";
 import { useScrollSpy } from "@/hooks/useScrollSpy";
-import { navLinks, siteConfig, resumeLink } from "@/lib/data";
+import { navLinks, resumeLink } from "@/lib/data";
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -32,14 +32,7 @@ export function Navbar() {
           : "bg-transparent"
       )}
     >
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4 md:px-8">
-        <a
-          href="#hero"
-          className="font-heading text-lg font-semibold text-text-primary transition-colors hover:text-accent-coral"
-        >
-          {siteConfig.name}
-        </a>
-
+      <div className="mx-auto flex max-w-6xl items-center justify-center px-6 py-4 md:px-8">
         <nav className="hidden items-center gap-8 md:flex">
           {navLinks.map((link) => (
             <a

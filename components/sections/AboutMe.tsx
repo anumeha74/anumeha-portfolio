@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { about } from "@/lib/data";
 import { SectionWrapper } from "@/components/ui/SectionWrapper";
@@ -51,14 +52,14 @@ export function AboutMe() {
           <div className="relative mx-auto aspect-[3/4] w-full max-w-xs overflow-hidden rounded-2xl bg-surface">
             {/* Geometric accent behind */}
             <div className="absolute -right-4 -bottom-4 h-full w-full rounded-2xl border border-accent-violet/20 bg-accent-violet/5" />
-            <div className="relative flex h-full w-full items-center justify-center rounded-2xl border border-border/50 bg-surface">
-              <div className="text-center">
-                <div className="mx-auto mb-3 flex h-16 w-16 items-center justify-center rounded-full bg-accent-coral/10">
-                  <span className="text-2xl">✨</span>
-                </div>
-                <p className="text-sm text-text-muted">Photo coming soon</p>
-              </div>
-            </div>
+            <Image
+              src={about.image}
+              alt={about.heading}
+              fill
+              className="relative rounded-2xl object-cover"
+              sizes="(max-width: 768px) 80vw, 320px"
+              priority
+            />
           </div>
         </motion.div>
       </div>
