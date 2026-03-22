@@ -24,7 +24,7 @@ export function Interests() {
 
           <div className="mx-auto mt-4 max-w-lg overflow-hidden rounded-2xl border border-border/50">
             <Image
-              src="/images/dog layout final.png"
+              src="/images/dog-layout-final.png"
               alt="Furry friends gallery"
               width={1080}
               height={1236}

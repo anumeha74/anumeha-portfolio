@@ -46,7 +46,7 @@ export function CaseStudies() {
                   }
             }
           >
-            <Card className="h-full border-border/50 bg-surface/50 transition-colors hover:border-border">
+            <Card className="h-full border-border/50 bg-surface/50 transition-all duration-300 hover:border-accent-violet/20 hover:bg-surface/80 hover:shadow-lg hover:shadow-accent-violet/5">
               <CardContent className="flex h-full flex-col p-6">
                 <Badge
                   variant="outline"

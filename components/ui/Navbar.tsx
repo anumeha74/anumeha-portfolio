@@ -32,7 +32,14 @@ export function Navbar() {
           : "bg-transparent"
       )}
     >
-      <div className="mx-auto flex max-w-6xl items-center justify-center px-6 py-4 md:px-8">
+      <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4 md:px-8">
+        <a
+          href="#hero"
+          className="font-heading text-lg font-semibold text-text-primary transition-colors hover:text-accent-coral"
+        >
+          Anumeha<span className="text-accent-coral">.</span>
+        </a>
+
         <nav className="hidden items-center gap-8 md:flex">
           {navLinks.map((link) => (
             <a

@@ -81,13 +81,14 @@ export const siteConfig: SiteConfig = {
   name: "Anumeha Jain",
   title: "Anumeha Jain — UX Researcher",
   description:
-    "Rooted in curiosity, driven by clarity, a UX Researcher on an ever-curious quest!",
+    "UX Researcher who turns messy user problems into clarity that teams can act on.",
   url: "https://anumehajain.com",
   ogImage: "/images/og-image.png",
 };
 
 export const navLinks: NavLink[] = [
   { label: "Work", href: "#work" },
+  { label: "Case Studies", href: "#cases" },
   { label: "About", href: "#about" },
   { label: "Interests", href: "#interests" },
   { label: "Contact", href: "#contact" },
@@ -100,8 +101,8 @@ export const hero: HeroData = {
   greeting: "Hey\u{1F44B}\u{1F3FB}, I\u2019m",
   name: "Anumeha Jain",
   tagline:
-    "Rooted in curiosity, driven by clarity, a UX Researcher on an ever-curious quest!",
-  labels: [],
+    "I turn messy user problems into clarity that teams can act on.",
+  labels: ["UX Researcher", "Former Engineer", "Insight Hunter"],
   cta: {
     primary: { text: "View My Work", href: "#work" },
     secondary: { text: "Get in Touch", href: "#contact" },
@@ -114,10 +115,9 @@ export const experience: ExperienceItem[] = [
     role: "Product Researcher & Designer",
     duration: "Oct 2025 – Present",
     bullets: [
-      "Conducted a comprehensive UX audit of ViaSocket — an automation platform — utilizing behavioral data analysis, competitor analysis, and usability testing to identify critical friction points in the flow-creation experience for first-time users.",
-      "Translated research insights into actionable design solutions by creating wireframes and prototypes that streamlined onboarding and simplified complex automation workflows.",
-      "Contributed to building and refining the design system to ensure consistency and scalability across the product.",
-      "Initiated and led cross-functional UX workshops across teams, covering research methodologies, design principles, and inspiration frameworks — enabling team-wide product thinking and collaborative identification of usability improvements.",
+      "Ran a full UX audit of ViaSocket\u2019s automation platform — behavioral analytics, competitor benchmarking, and usability tests — uncovering critical friction points that blocked first-time users from completing their first flow.",
+      "Designed wireframes and prototypes that simplified onboarding, reducing the steps to create an automation workflow.",
+      "Launched cross-functional UX workshops across teams, embedding research-driven thinking into product decisions and surfacing usability issues collaboratively.",
     ],
   },
   {
@@ -125,9 +125,9 @@ export const experience: ExperienceItem[] = [
     role: "UX Researcher",
     duration: "12 Months",
     bullets: [
-      "Led 10+ field studies at inclusive schools using contextual inquiries, interviews, and ethnographic research, informing 90% of early product hypotheses.",
-      "Designed and validated a modular content framework for visually impaired students, resulting in a 50% increase in engagement and retention.",
-      "Led 10+ research alignment sessions with engineers to translate user needs into actionable features.",
+      "Led 10+ field studies at inclusive schools through contextual inquiries and ethnographic observation — findings informed 90% of early product hypotheses and directly shaped the V1 feature set.",
+      "Designed and validated a modular content framework for visually impaired students, achieving a 50% lift in engagement and concept retention.",
+      "Ran research alignment sessions with engineers throughout the sprint cycle, ensuring user needs stayed central to implementation decisions.",
     ],
   },
   {
@@ -135,9 +135,8 @@ export const experience: ExperienceItem[] = [
     role: "Associate UX Researcher",
     duration: "4 Months",
     bullets: [
-      "Led foundational research across three cohorts, generating insights that shaped product direction and design iterations.",
-      "Conducted end-to-end research across B2B and B2C products using usability testing, contextual inquiry, and user interviews, synthesizing insights into actionable recommendations.",
-      "Collaborated with product designers to translate insights into design solutions that enhanced product strategy.",
+      "Owned foundational research across three distinct user cohorts for a career exploration product — findings reshaped the product roadmap and prioritized two new feature areas.",
+      "Planned and executed end-to-end studies (screeners, recruiting, interview guides, synthesis) across B2B and B2C product lines using usability testing and contextual inquiry.",
     ],
   },
   {
@@ -145,36 +144,36 @@ export const experience: ExperienceItem[] = [
     role: "UI/UX Design Intern",
     duration: "5 Months",
     bullets: [
-      "Redesigned the hotel management system\u2019s information architecture, making key workflows faster and more intuitive.",
-      "Designed features like Global Search, Tape Chart View, Folio Design, and Room View, improving visual hierarchy and navigation.",
+      "Redesigned the information architecture of a hotel management system, shortening key booking and check-in workflows.",
+      "Shipped features including Global Search, Tape Chart View, and Room View — improved visual hierarchy and reduced navigation steps.",
     ],
   },
 ];
 
 export const caseStudies: CaseStudy[] = [
   {
-    title: "Improving First-Time User Experience for ViaSocket",
+    title: "Why First-Time Users Couldn\u2019t Build Their First Automation",
     company: "Walkover",
     description:
-      "Conducted an end-to-end UX audit of ViaSocket's flow-creation experience using behavioral data analysis, competitor benchmarking, and usability testing. Synthesized findings into actionable insights and designed wireframes and prototypes to eliminate onboarding friction for new users.",
-    methods: ["UX Audit", "Usability Testing", "Competitor Analysis", "Behavioral Data Analysis", "Wireframing & Prototyping", "Insight Synthesis"],
-    outcome: "Streamlined first-time user onboarding and improved flow-creation experience through research-driven design solutions",
+      "ViaSocket\u2019s automation platform had strong power users but new signups were dropping off before creating their first flow. I ran a mixed-methods audit \u2014 behavioral funnel analysis to pinpoint where users stalled, competitor benchmarking to identify onboarding patterns we were missing, and moderated usability tests with 8 first-time users. The biggest surprise: users understood the concept but couldn\u2019t map their real-world task to the platform\u2019s abstraction. I redesigned the onboarding flow with guided templates and contextual prompts.",
+    methods: ["Behavioral Analytics", "Usability Testing", "Competitor Benchmarking", "Wireframing & Prototyping"],
+    outcome: "Simplified onboarding flow shipped \u2014 reduced steps to first automation and addressed the core abstraction gap for new users",
   },
   {
-    title: "Redesigning Accessible Learning",
+    title: "Making Self-Paced Learning Work for Visually Impaired Students",
     company: "UDot",
     description:
-      "Conducted field studies at inclusive schools to understand how visually impaired students engage with self-paced learning, then designed a modular content framework to simplify their experience.",
-    methods: ["Field Studies", "Contextual Inquiry", "Usability Testing"],
-    outcome: "50% increase in engagement and retention",
+      "Spent months embedded in inclusive schools, observing how visually impaired students navigate self-paced learning. Through contextual inquiries and interviews, I discovered that the core issue wasn\u2019t content accessibility \u2014 it was cognitive overload from unstructured lesson flows. I designed a modular content framework that broke lessons into digestible, sequenced chunks with clear audio cues.",
+    methods: ["Ethnographic Research", "Contextual Inquiry", "Usability Testing", "Framework Design"],
+    outcome: "50% increase in engagement and concept retention after framework rollout",
   },
   {
-    title: "Career Exploration Research",
+    title: "Understanding How Three Different User Groups Explore Careers",
     company: "ColReTech",
     description:
-      "Led foundational research across three distinct cohorts to understand how users explore career paths, generating insights that directly shaped product direction.",
-    methods: ["User Interviews", "B2B/B2C Research", "Insight Synthesis"],
-    outcome: "Shaped product roadmap and design iterations",
+      "The product team had assumptions about career exploration behavior but no research backing. I designed and led foundational studies across three distinct cohorts \u2014 each with different motivations, constraints, and mental models. The research revealed that the product was optimizing for browse behavior when users actually needed guided exploration. Findings reprioritized the roadmap around two new feature areas.",
+    methods: ["User Interviews", "Cohort Analysis", "Research Synthesis"],
+    outcome: "Reshaped product roadmap \u2014 two new feature areas prioritized based on research findings",
   },
 ];
 
@@ -186,24 +185,17 @@ export const testimonials: Testimonial[] = [
     role: "AI & Computational Photography Researcher",
     company: "UDot",
   },
-  {
-    quote:
-      "Working with Anumeha was a turning point for our design process. She brought empathy and rigor in equal measure.",
-    name: "Your Name Here",
-    role: "Role",
-    company: "Company",
-  },
 ];
 
 export const about: AboutData = {
   heading: "Meet Your Friendly UX Researcher!",
   bio: [
-    "My passion for understanding people\u2019s experiences led me to turn my curiosity into a career. As an extroverted soul, I am in my element when connecting with people, listening to their stories, and diving deep into their experiences. I\u2019ve always been the one eager to hear people\u2019s stories and lend a helping hand.",
-    "It all started long ago when I figured out I was a way more empathic person than a normal one, so I decided to use these personal attributes in my career.",
-    "When I am not doing research stuff, you will find me either playing with patterns & dogs or carving my own thoughts.",
+    "I started my career as an engineer, but I kept gravitating toward the \u201Cwhy\u201D behind what we were building. That curiosity led me to UX research \u2014 where I could spend my days listening to real people and turning their experiences into products that actually work for them.",
+    "I believe the best research happens close to users, not behind a screen. Whether it\u2019s sitting in a classroom with visually impaired students or running workshops with cross-functional teams, I\u2019m most energized when I\u2019m in the middle of real conversations that surface unexpected truths.",
+    "When I\u2019m not deep in a research synthesis, you\u2019ll find me playing with patterns and dogs, or carving my own thoughts through writing.",
   ],
   highlightPhrase:
-    "I\u2019ve chosen a career that lets me do what I love: knowing people and their problems.",
+    "I chose a career that lets me do what I do best: understanding people deeply enough to build things that matter to them.",
   image: "/images/m2.jpeg",
 };
 
@@ -234,7 +226,7 @@ export const interests: InterestsData = {
 
 export const contact: ContactData = {
   heading: "Let\u2019s Work Together!",
-  subtext: "To translate your vision into impactful outcomes",
+  subtext: "Have a user problem that needs clarity? Let\u2019s talk.",
   email: "anumehauxr@gmail.com",
   links: [
     {

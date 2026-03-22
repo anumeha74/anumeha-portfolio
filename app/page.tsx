@@ -1,4 +1,5 @@
 import { Navbar } from "@/components/ui/Navbar";
+import { ScrollToTop } from "@/components/ui/ScrollToTop";
 import { Hero } from "@/components/sections/Hero";
 import { WorkExperience } from "@/components/sections/WorkExperience";
 import { CaseStudies } from "@/components/sections/CaseStudies";
@@ -22,6 +23,7 @@ export default function Home() {
         <Contact />
       </main>
       <Footer />
+      <ScrollToTop />
     </>
   );
 }

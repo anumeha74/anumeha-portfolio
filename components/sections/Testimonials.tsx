@@ -20,7 +20,7 @@ export function Testimonials() {
       </p>
 
       <motion.div
-        className="mt-12 grid gap-8 md:grid-cols-2"
+        className={`mt-12 grid gap-8 ${testimonials.length > 1 ? "md:grid-cols-2" : "mx-auto max-w-2xl"}`}
         initial={prefersReducedMotion ? false : "hidden"}
         whileInView="visible"
         viewport={{ once: true, margin: "-50px" }}
@@ -46,7 +46,7 @@ export function Testimonials() {
                   }
             }
           >
-            <Card className="h-full border-border/50 bg-surface/50">
+            <Card className="h-full border-border/50 bg-surface/50 transition-all duration-300 hover:border-accent-coral/20 hover:shadow-lg hover:shadow-accent-coral/5">
               <CardContent className="flex h-full flex-col p-6">
                 <Quote className="mb-4 h-5 w-5 text-accent-coral/40" />
                 <blockquote className="flex-1 text-base leading-relaxed text-text-secondary italic">
